@@ -1,0 +1,1177 @@
+{
+    "object": "list",
+    "results": [
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8043-99e6-e275cabcea80",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:34:00.000Z",
+            "last_edited_time": "2026-01-20T09:34:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_1",
+            "heading_1": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "This",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "This",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80e6-8a2c-ee7fc9ede7be",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:34:00.000Z",
+            "last_edited_time": "2026-01-20T09:34:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_2",
+            "heading_2": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "is",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "is",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8045-a009-e594c4528040",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:34:00.000Z",
+            "last_edited_time": "2026-01-20T09:34:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_3",
+            "heading_3": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "a",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "a",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8053-808e-d6aea0ee45fb",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:34:00.000Z",
+            "last_edited_time": "2026-01-20T09:34:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "to_do",
+            "to_do": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "checking point",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "checking point",
+                        "href": null
+                    }
+                ],
+                "checked": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8006-a107-dae63d030c38",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:34:00.000Z",
+            "last_edited_time": "2026-01-20T09:34:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "bulleted_list_item",
+            "bulleted_list_item": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "showing",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "showing",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80df-af5d-d784788df3cc",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:34:00.000Z",
+            "last_edited_time": "2026-01-20T09:34:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "numbered_list_item",
+            "numbered_list_item": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "that",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "that",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-805c-84ee-e417fd471f63",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:34:00.000Z",
+            "last_edited_time": "2026-01-20T09:34:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "toggle",
+            "toggle": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "this is a toggle",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "this is a toggle",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8084-a3ce-d968c38fa5c1",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:34:00.000Z",
+            "last_edited_time": "2026-01-20T09:35:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "code",
+            "code": {
+                "caption": [],
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "This is a code block",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "This is a code block",
+                        "href": null
+                    }
+                ],
+                "language": "javascript"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-808a-a4d9-eb784b02e47c",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:35:00.000Z",
+            "last_edited_time": "2026-01-20T09:35:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "child_page",
+            "child_page": {
+                "title": "This is another page"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8054-8494-c987e1b758a6",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:35:00.000Z",
+            "last_edited_time": "2026-01-20T09:35:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "This is just normal text",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "This is just normal text",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80f5-a994-e2ff57645937",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:35:00.000Z",
+            "last_edited_time": "2026-01-20T09:35:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80ac-bf96-c8cc3e8e8182",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:35:00.000Z",
+            "last_edited_time": "2026-01-20T09:35:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "callout",
+            "callout": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "this is call out",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "this is call out",
+                        "href": null
+                    }
+                ],
+                "icon": {
+                    "type": "emoji",
+                    "emoji": "⚠️"
+                },
+                "color": "gray_background"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-806e-9bcb-d82974350690",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:35:00.000Z",
+            "last_edited_time": "2026-01-20T09:35:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "quote",
+            "quote": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "This is an empty quote",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "This is an empty quote",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-809b-aec1-e2bedfd0c5c4",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:36:00.000Z",
+            "last_edited_time": "2026-01-20T09:36:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "table",
+            "table": {
+                "table_width": 3,
+                "has_column_header": false,
+                "has_row_header": true
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80a5-80ab-cd002f13f505",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:36:00.000Z",
+            "last_edited_time": "2026-01-20T09:36:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "divider",
+            "divider": {}
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8069-b53e-ec5d0638a561",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:36:00.000Z",
+            "last_edited_time": "2026-01-20T09:36:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "link_to_page",
+            "link_to_page": {
+                "type": "page_id",
+                "page_id": "17ab2a8f-171b-8019-89b5-e77779ffab3b"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8052-95b7-fbc9f3742f24",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:36:00.000Z",
+            "last_edited_time": "2026-01-20T09:36:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80d0-bf0b-f8be45e4fd28",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:36:00.000Z",
+            "last_edited_time": "2026-01-20T09:36:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "I maybe want to reference ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "I maybe want to reference ",
+                        "href": null
+                    },
+                    {
+                        "type": "mention",
+                        "mention": {
+                            "type": "page",
+                            "page": {
+                                "id": "2eeb2a8f-171b-8115-a5dc-e77447372f58"
+                            }
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Blood Type and Personality Theory | Chat with Gemini",
+                        "href": "https://www.notion.so/2eeb2a8f171b8115a5dce77447372f58"
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " this page",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " this page",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80cb-a079-f2de69095ba1",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:37:00.000Z",
+            "last_edited_time": "2026-01-20T09:37:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80e9-9e7d-c1d3307b9f9d",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:36:00.000Z",
+            "last_edited_time": "2026-01-20T09:37:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_2",
+            "heading_2": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "This is an equation ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "This is an equation ",
+                        "href": null
+                    },
+                    {
+                        "type": "equation",
+                        "equation": {
+                            "expression": "e=mc^2"
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "e=mc^2",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80f1-b13a-cc256ce33bea",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:37:00.000Z",
+            "last_edited_time": "2026-01-20T09:38:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_1",
+            "heading_1": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "This is inline code ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "This is inline code ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "const () => {}()",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": true,
+                            "color": "default"
+                        },
+                        "plain_text": "const () => {}()",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8070-a465-dd01fb993657",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:38:00.000Z",
+            "last_edited_time": "2026-01-20T09:38:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "bulleted_list_item",
+            "bulleted_list_item": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "This is inline mention ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "This is inline mention ",
+                        "href": null
+                    },
+                    {
+                        "type": "mention",
+                        "mention": {
+                            "type": "user",
+                            "user": {
+                                "object": "user",
+                                "id": "cd747b59-3385-4771-8b18-def3fb74823d",
+                                "name": "Zach",
+                                "avatar_url": "https://s3-us-west-2.amazonaws.com/public.notion-static.com/d7adade5-a6d3-46a3-b8a5-379875d838f4/A_small_sleek_cube.png",
+                                "type": "person",
+                                "person": {
+                                    "email": "s22229568@al.tiu.ac.jp"
+                                }
+                            }
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "@Zach",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " just calling myself here",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " just calling myself here",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80b9-b9ad-c64b98b58508",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:38:00.000Z",
+            "last_edited_time": "2026-01-20T09:38:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "callout",
+            "callout": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "This is inline mention date ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "This is inline mention date ",
+                        "href": null
+                    },
+                    {
+                        "type": "mention",
+                        "mention": {
+                            "type": "date",
+                            "date": {
+                                "start": "2026-01-20T19:00:00.000+09:00",
+                                "end": null,
+                                "time_zone": null
+                            }
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "2026-01-20T19:00:00.000+09:00",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " just passed today",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " just passed today",
+                        "href": null
+                    }
+                ],
+                "icon": {
+                    "type": "emoji",
+                    "emoji": "🔒"
+                },
+                "color": "gray_background"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8033-a651-d4957b891405",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:38:00.000Z",
+            "last_edited_time": "2026-01-20T09:38:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8057-b26a-daa4c9a43aa7",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:39:00.000Z",
+            "last_edited_time": "2026-01-20T09:39:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "column_list",
+            "column_list": {}
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80dd-bbfe-f65df561c7cf",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:39:00.000Z",
+            "last_edited_time": "2026-01-20T09:40:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "equation",
+            "equation": {
+                "expression": "\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80b0-b530-f51a712fc74d",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2eeb2a8f-171b-8028-84cf-cc62e10aa620"
+            },
+            "created_time": "2026-01-20T09:41:00.000Z",
+            "last_edited_time": "2026-01-20T09:41:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_2",
+            "heading_2": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Just in case",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Just in case",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": true,
+                "color": "default"
+            }
+        }
+    ],
+    "next_cursor": null,
+    "has_more": false,
+    "type": "block",
+    "block": {},
+    "request_id": "9a0825c5-4c3c-4261-aed3-7dd720e68764"
+}

@@ -1,0 +1,890 @@
+{
+    "object": "list",
+    "results": [
+        {
+            "object": "block",
+            "id": "ba88b200-9c64-4789-8867-b6ad97ed8fcc",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:45:00.000Z",
+            "last_edited_time": "2023-04-15T06:46:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_3",
+            "heading_3": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "By Tiago Forte",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "By Tiago Forte",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "76da2868-4458-4470-a8c2-47ea9b76aad2",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:45:00.000Z",
+            "last_edited_time": "2023-04-15T06:45:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "divider",
+            "divider": {}
+        },
+        {
+            "object": "block",
+            "id": "5f82bb70-abe1-4ef4-89b3-a6b7304577a1",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:46:00.000Z",
+            "last_edited_time": "2023-04-15T06:46:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "c6c6207a-a61f-4f24-9c7f-e62a6f11aebd",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:35:00.000Z",
+            "last_edited_time": "2024-03-30T05:54:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "to_do",
+            "to_do": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Create a list of projects",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "yellow_background"
+                        },
+                        "plain_text": "Create a list of projects",
+                        "href": null
+                    }
+                ],
+                "checked": true,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "7218b398-ccd8-4254-99b9-b13f8e1fbbac",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:36:00.000Z",
+            "last_edited_time": "2024-03-30T05:54:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "to_do",
+            "to_do": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Start with a simple capturing and then build a PARA system around it.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Start with a simple capturing and then build a PARA system around it.",
+                        "href": null
+                    }
+                ],
+                "checked": true,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "7780f0a0-d970-4b9e-8737-2f014d859514",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:41:00.000Z",
+            "last_edited_time": "2023-04-15T06:43:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "quote",
+            "quote": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "A complex system that works is invariably found to have evolved from a simple system that worked.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "A complex system that works is invariably found to have evolved from a simple system that worked.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "45120e4a-dc1f-4656-b48a-cf18d77683bc",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:43:00.000Z",
+            "last_edited_time": "2024-03-30T05:54:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "to_do",
+            "to_do": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "The information exhaustion is existing. We’re consuming information too much these days",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "The information exhaustion is existing. We’re consuming information too much these days",
+                        "href": null
+                    }
+                ],
+                "checked": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "875595e9-4c3c-4f3f-a88a-5d5f79183e96",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:55:00.000Z",
+            "last_edited_time": "2023-04-15T06:55:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_1",
+            "heading_1": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Creative Mindset",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Creative Mindset",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "e82fa91c-2db9-4338-84f5-a774b4dd68ad",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:48:00.000Z",
+            "last_edited_time": "2023-04-15T13:26:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "bulleted_list_item",
+            "bulleted_list_item": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "The FOMI is when we’re afraid to lose information. We’re believe there’s something out there that we’re gonna miss. That’s when we need a second brain. ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "The FOMI is when we’re afraid to lose information. We’re believe there’s something out there that we’re gonna miss. That’s when we need a second brain. ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "We should switch from being a consumer to being a creator. ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "yellow_background"
+                        },
+                        "plain_text": "We should switch from being a consumer to being a creator. ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "That’s when you can express thing’s you’ve been keeping; you’re ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "yellow_background"
+                        },
+                        "plain_text": "That’s when you can express thing’s you’ve been keeping; you’re ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "unloading ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "yellow_background"
+                        },
+                        "plain_text": "unloading ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "the information.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "yellow_background"
+                        },
+                        "plain_text": "the information.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "559f4ad2-4385-4934-b6ec-b757742f4600",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:50:00.000Z",
+            "last_edited_time": "2023-04-15T13:25:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "quote",
+            "quote": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "If we’re not creative, machine’s gonna do that instead of us soon.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "If we’re not creative, machine’s gonna do that instead of us soon.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "41287565-6774-40d0-8b18-83dda159043c",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:52:00.000Z",
+            "last_edited_time": "2023-04-15T06:54:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "bulleted_list_item",
+            "bulleted_list_item": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "When we’re decided to go public, we usually spend private time refining ideas and things we wanna express. ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "When we’re decided to go public, we usually spend private time refining ideas and things we wanna express. ",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "0f856e21-fc0e-49a9-b8d7-05270540b752",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:54:00.000Z",
+            "last_edited_time": "2023-04-15T06:55:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "bulleted_list_item",
+            "bulleted_list_item": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Second brain helps us decide what’s important than what’s arousing the sensation.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Second brain helps us decide what’s important than what’s arousing the sensation.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "32d27afa-da40-4bc8-b9cf-47dc065bfcfb",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T06:56:00.000Z",
+            "last_edited_time": "2023-04-15T06:57:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "callout",
+            "callout": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "The mean of going into the second brain ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "The mean of going into the second brain ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "is to be creative, ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": true,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "is to be creative, ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "rather than finding a way to capture everything, it’s about the value of the information.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "rather than finding a way to capture everything, it’s about the value of the information.",
+                        "href": null
+                    }
+                ],
+                "icon": {
+                    "type": "emoji",
+                    "emoji": "💡"
+                },
+                "color": "gray_background"
+            }
+        },
+        {
+            "object": "block",
+            "id": "b4756bae-cd87-4a49-a7c3-70d724fa57b6",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T07:43:00.000Z",
+            "last_edited_time": "2023-04-15T07:43:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "bulleted_list_item",
+            "bulleted_list_item": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "This week people have mentioned twice about the ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "This week people have mentioned twice about the ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "blank page",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": true,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "blank page",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": ".",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": ".",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "30631e9f-0270-492e-b063-44745d18ab43",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T07:43:00.000Z",
+            "last_edited_time": "2023-04-15T08:04:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "bulleted_list_item",
+            "bulleted_list_item": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Expressing is like after doing the research",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Expressing is like after doing the research",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "96f3eba8-fd6f-4877-8641-ebfe0faa3f6e",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T07:58:00.000Z",
+            "last_edited_time": "2023-04-15T13:26:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "quote",
+            "quote": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "The beginning of the project is a sacred moment.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "The beginning of the project is a sacred moment.",
+                        "href": null
+                    }
+                ],
+                "color": "yellow_background"
+            }
+        },
+        {
+            "object": "block",
+            "id": "b72cb75b-6acf-4edc-bd1b-47fb7effafe7",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T08:07:00.000Z",
+            "last_edited_time": "2023-04-15T08:09:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "bulleted_list_item",
+            "bulleted_list_item": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "The goal and the projects are needed to be separated. Projects are like a vehicle to get us to the finish line. People often fuse two things together. The point is that when you start to view it as two separated things, you have more options, more means to get to the finish line.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "The goal and the projects are needed to be separated. Projects are like a vehicle to get us to the finish line. People often fuse two things together. The point is that when you start to view it as two separated things, you have more options, more means to get to the finish line.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "aa5213cd-7447-436e-b4b8-14e4bb70a33d",
+            "parent": {
+                "type": "page_id",
+                "page_id": "1561806b-6787-49ee-afad-b758bcf9777f"
+            },
+            "created_time": "2023-04-15T08:58:00.000Z",
+            "last_edited_time": "2023-04-15T08:58:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [],
+                "color": "default"
+            }
+        }
+    ],
+    "next_cursor": null,
+    "has_more": false,
+    "type": "block",
+    "block": {},
+    "request_id": "5386f245-e420-48fc-978c-1ce50f08b548"
+}

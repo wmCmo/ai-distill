@@ -1,0 +1,340 @@
+{
+    "object": "list",
+    "results": [
+        {
+            "object": "block",
+            "id": "158b2a8f-171b-807b-b8c8-c2d0fcfb3c11",
+            "parent": {
+                "type": "page_id",
+                "page_id": "157b2a8f-171b-808b-9366-f6abde2e768a"
+            },
+            "created_time": "2024-12-10T04:59:00.000Z",
+            "last_edited_time": "2024-12-10T04:59:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "mention",
+                        "mention": {
+                            "type": "date",
+                            "date": {
+                                "start": "2024-12-09",
+                                "end": null,
+                                "time_zone": null
+                            }
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": true,
+                            "color": "default"
+                        },
+                        "plain_text": "2024-12-09",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " ",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "157b2a8f-171b-8014-bcdf-c5368efbd3f3",
+            "parent": {
+                "type": "page_id",
+                "page_id": "157b2a8f-171b-808b-9366-f6abde2e768a"
+            },
+            "created_time": "2024-12-09T04:25:00.000Z",
+            "last_edited_time": "2024-12-09T05:12:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_1",
+            "heading_1": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Digital Divide",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Digital Divide",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "157b2a8f-171b-8082-b0d8-eaea24fd1da2",
+            "parent": {
+                "type": "page_id",
+                "page_id": "157b2a8f-171b-808b-9366-f6abde2e768a"
+            },
+            "created_time": "2024-12-09T04:26:00.000Z",
+            "last_edited_time": "2024-12-09T05:12:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "table",
+            "table": {
+                "table_width": 3,
+                "has_column_header": false,
+                "has_row_header": false
+            }
+        },
+        {
+            "object": "block",
+            "id": "157b2a8f-171b-8072-b64e-c84e97fc14bf",
+            "parent": {
+                "type": "page_id",
+                "page_id": "157b2a8f-171b-808b-9366-f6abde2e768a"
+            },
+            "created_time": "2024-12-09T05:12:00.000Z",
+            "last_edited_time": "2024-12-09T05:28:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_1",
+            "heading_1": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "仕事の問題",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "仕事の問題",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "157b2a8f-171b-805f-bc86-fdfcf3f3489c",
+            "parent": {
+                "type": "page_id",
+                "page_id": "157b2a8f-171b-808b-9366-f6abde2e768a"
+            },
+            "created_time": "2024-12-09T05:12:00.000Z",
+            "last_edited_time": "2024-12-09T05:26:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "table",
+            "table": {
+                "table_width": 3,
+                "has_column_header": false,
+                "has_row_header": false
+            }
+        },
+        {
+            "object": "block",
+            "id": "158b2a8f-171b-8080-9093-f9615de8ca1c",
+            "parent": {
+                "type": "page_id",
+                "page_id": "157b2a8f-171b-808b-9366-f6abde2e768a"
+            },
+            "created_time": "2024-12-10T04:59:00.000Z",
+            "last_edited_time": "2024-12-10T04:59:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "divider",
+            "divider": {}
+        },
+        {
+            "object": "block",
+            "id": "158b2a8f-171b-8042-abd9-f635ef76688b",
+            "parent": {
+                "type": "page_id",
+                "page_id": "157b2a8f-171b-808b-9366-f6abde2e768a"
+            },
+            "created_time": "2024-12-10T04:57:00.000Z",
+            "last_edited_time": "2024-12-10T04:58:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_1",
+            "heading_1": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "地球温暖化",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "地球温暖化",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "158b2a8f-171b-80c7-8cd4-df87bca33a9e",
+            "parent": {
+                "type": "page_id",
+                "page_id": "157b2a8f-171b-808b-9366-f6abde2e768a"
+            },
+            "created_time": "2024-12-10T04:58:00.000Z",
+            "last_edited_time": "2024-12-10T05:18:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": true,
+            "archived": false,
+            "in_trash": false,
+            "type": "table",
+            "table": {
+                "table_width": 3,
+                "has_column_header": true,
+                "has_row_header": true
+            }
+        },
+        {
+            "object": "block",
+            "id": "158b2a8f-171b-80e7-b82c-e41e5db0c38d",
+            "parent": {
+                "type": "page_id",
+                "page_id": "157b2a8f-171b-808b-9366-f6abde2e768a"
+            },
+            "created_time": "2024-12-10T04:58:00.000Z",
+            "last_edited_time": "2024-12-10T04:58:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [],
+                "color": "default"
+            }
+        }
+    ],
+    "next_cursor": null,
+    "has_more": false,
+    "type": "block",
+    "block": {},
+    "request_id": "99cdc097-0faf-4c13-baf0-893285ed61ca"
+}
