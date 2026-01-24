@@ -1,0 +1,115 @@
+{
+    "object": "list",
+    "results": [
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-803e-ad1b-c12ee68b0ca4",
+            "parent": {
+                "type": "block_id",
+                "block_id": "2eeb2a8f-171b-809b-aec1-e2bedfd0c5c4"
+            },
+            "created_time": "2026-01-20T09:36:00.000Z",
+            "last_edited_time": "2026-01-20T09:36:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "table_row",
+            "table_row": {
+                "cells": [
+                    [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "this is table with many empty cells",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "this is table with many empty cells",
+                            "href": null
+                        }
+                    ],
+                    [],
+                    []
+                ]
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-8005-b57c-dbd4de388883",
+            "parent": {
+                "type": "block_id",
+                "block_id": "2eeb2a8f-171b-809b-aec1-e2bedfd0c5c4"
+            },
+            "created_time": "2026-01-20T09:36:00.000Z",
+            "last_edited_time": "2026-01-20T09:36:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "table_row",
+            "table_row": {
+                "cells": [
+                    [],
+                    [],
+                    []
+                ]
+            }
+        },
+        {
+            "object": "block",
+            "id": "2eeb2a8f-171b-80f3-8ce7-fc7008395e16",
+            "parent": {
+                "type": "block_id",
+                "block_id": "2eeb2a8f-171b-809b-aec1-e2bedfd0c5c4"
+            },
+            "created_time": "2026-01-20T09:36:00.000Z",
+            "last_edited_time": "2026-01-20T09:36:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "table_row",
+            "table_row": {
+                "cells": [
+                    [],
+                    [],
+                    []
+                ]
+            }
+        }
+    ],
+    "next_cursor": null,
+    "has_more": false,
+    "type": "block",
+    "block": {},
+    "request_id": "291fbbe2-9cf7-48eb-ac4f-eb59cb570687"
+}

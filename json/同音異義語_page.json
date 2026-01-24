@@ -1,0 +1,150 @@
+{
+    "object": "page",
+    "id": "17ab2a8f-171b-8019-89b5-e77779ffab3b",
+    "created_time": "2025-01-13T02:21:00.000Z",
+    "last_edited_time": "2026-01-22T12:14:00.000Z",
+    "created_by": {
+        "object": "user",
+        "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+    },
+    "last_edited_by": {
+        "object": "user",
+        "id": "cd747b59-3385-4771-8b18-def3fb74823d"
+    },
+    "cover": null,
+    "icon": null,
+    "parent": {
+        "type": "database_id",
+        "database_id": "bf9287a2-fb1f-4f78-9eeb-2b6107571f8a"
+    },
+    "archived": false,
+    "in_trash": false,
+    "is_locked": false,
+    "properties": {
+        "Resources": {
+            "id": "%3CYs%3D",
+            "type": "relation",
+            "relation": [],
+            "has_more": false
+        },
+        "Reference": {
+            "id": "AzHf",
+            "type": "relation",
+            "relation": [],
+            "has_more": false
+        },
+        "Areas": {
+            "id": "K%7BBR",
+            "type": "relation",
+            "relation": [],
+            "has_more": false
+        },
+        "Tags": {
+            "id": "TtLg",
+            "type": "relation",
+            "relation": [],
+            "has_more": false
+        },
+        "Back Link Notes": {
+            "id": "%5BINe",
+            "type": "relation",
+            "relation": [],
+            "has_more": false
+        },
+        "Page ID": {
+            "id": "%5DzNF",
+            "type": "formula",
+            "formula": {
+                "type": "string",
+                "string": "17ab2a8f171b801989b5e77779ffab3b"
+            }
+        },
+        "Created": {
+            "id": "dTxu",
+            "type": "created_time",
+            "created_time": "2025-01-13T02:21:00.000Z"
+        },
+        "Archived": {
+            "id": "jCRH",
+            "type": "checkbox",
+            "checkbox": false
+        },
+        "Random Index": {
+            "id": "rEGN",
+            "type": "formula",
+            "formula": {
+                "type": "string",
+                "string": "2544"
+            }
+        },
+        "Actions": {
+            "id": "ub%5E%3F",
+            "type": "relation",
+            "relation": [],
+            "has_more": false
+        },
+        "URL": {
+            "id": "woj_",
+            "type": "url",
+            "url": null
+        },
+        "Need Distillation": {
+            "id": "y%3CJO",
+            "type": "checkbox",
+            "checkbox": false
+        },
+        "Request Distillation": {
+            "id": "yWUI",
+            "type": "button",
+            "button": {}
+        },
+        "Project": {
+            "id": "%7Bv%3Av",
+            "type": "relation",
+            "relation": [],
+            "has_more": false
+        },
+        "Page": {
+            "id": "title",
+            "type": "title",
+            "title": [
+                {
+                    "type": "text",
+                    "text": {
+                        "content": "同音異義語",
+                        "link": null
+                    },
+                    "annotations": {
+                        "bold": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false,
+                        "code": false,
+                        "color": "default"
+                    },
+                    "plain_text": "同音異義語",
+                    "href": null
+                }
+            ]
+        },
+        "Owner": {
+            "id": "notion%3A%2F%2Fwiki%2Fowner_property",
+            "type": "people",
+            "people": [
+                {
+                    "object": "user",
+                    "id": "cd747b59-3385-4771-8b18-def3fb74823d",
+                    "name": "Zach",
+                    "avatar_url": "https://s3-us-west-2.amazonaws.com/public.notion-static.com/d7adade5-a6d3-46a3-b8a5-379875d838f4/A_small_sleek_cube.png",
+                    "type": "person",
+                    "person": {
+                        "email": "s22229568@al.tiu.ac.jp"
+                    }
+                }
+            ]
+        }
+    },
+    "url": "https://www.notion.so/17ab2a8f171b801989b5e77779ffab3b",
+    "public_url": null,
+    "request_id": "5a4185c5-66c1-4a9d-a4b3-8d8781804237"
+}
